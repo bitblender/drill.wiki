@@ -37,7 +37,7 @@ all: 10.10.100.[11-14]
 
 4 rows selected (2.206 seconds)
 
-0: jdbc:drill:> _select * from cp.`employee.json` limit 3;_
+0: jdbc:drill:> _SELECT * FROM cp.`employee.json` LIMIT 3;_
 
 ...
 
