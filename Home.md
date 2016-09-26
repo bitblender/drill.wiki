@@ -10,14 +10,14 @@ This page explains how to setup Drill on a dev cluster which does not have any M
 
 ## **clush**
 
-* Subsequent instructions will be using _clustershell (clush)_ to perform installation on the nodes in the cluster. Install clush if it is missing then edit the /etc/clustershell/groups file to include an alias for all the machines in your cluster, using the format shown below as an example:
+* Subsequent instructions will be using _clustershell (clush)_ to perform installation on the nodes in the cluster. Install clush then edit the /etc/clustershell/groups file to include an alias for all the machines in your cluster, using the format shown below as an example:
 all: 10.10.100.[11-14]
 
 * You also need to setup ssh keys, on all the cluster nodes, for whatever(root or mapr) user you will run clush as. 
 
 ## **Installing Drill**
 
-* In /etc/yum.repos.d/mapr_ecosystem.repo change _"baseurl = http://package.qa.lab/releases/ecosystem-5.x/redhat"_ to _"baseurl = http://package.mapr.com/releases/ecosystem-5.x/redat"_
+* In /etc/yum.repos.d/mapr_ecosystem.repo change _baseurl = http://package.qa.lab/releases/ecosystem-5.x/redhat_ to _baseurl = http://package.mapr.com/releases/ecosystem-5.x/redat_
 
 * sudo clush -g all yum install -y mapr-drill.noarch
 
