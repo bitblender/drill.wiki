@@ -31,13 +31,8 @@ all: 10.10.100.[11-14]
 
 0: jdbc:drill:> SELECT * FROM sys.drillbits;
 +-------------------+------------+---------------+------------+----------+
-|     hostname      | user_port  | control_port  | data_port  | current  |
-+-------------------+------------+---------------+------------+----------+
-| qa-node11.qa.lab  | 31010      | 31011         | 31012      | false    |
-| qa-node13.qa.lab  | 31010      | 31011         | 31012      | false    |
-| qa-node12.qa.lab  | 31010      | 31011         | 31012      | false    |
-| qa-node14.qa.lab  | 31010      | 31011         | 31012      | true     |
-+-------------------+------------+---------------+------------+----------+
+...
+...
 4 rows selected (2.206 seconds)
 
 0: jdbc:drill:> select * from cp.`employee.json` limit 3;
