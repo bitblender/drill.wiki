@@ -53,9 +53,9 @@ all: 10.10.100.[11-14]
 
 To run this test first download a parquet file from [here](https://github.com/bitblender/parquet-samples). Then add the file to the MapR FS
 
-_hadoop fs -mkdir /tmp_
-_hadoop fs -put tmp.gz.parquet /tmp_
-_hadoop fs -ls /_
+* _hadoop fs -mkdir /tmp_
+* _hadoop fs -put tmp.gz.parquet /tmp_
+* _hadoop fs -ls /_
 
 Then query it by running
 
