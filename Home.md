@@ -30,15 +30,23 @@ all: 10.10.100.[11-14]
 ## **Test your Drill setup**
 
 0: jdbc:drill:> SELECT * FROM sys.drillbits;
+
 +-------------------+------------+---------------+------------+----------+
+
 ...
+
 ...
+
 4 rows selected (2.206 seconds)
 
 0: jdbc:drill:> select * from cp.`employee.json` limit 3;
+
 +--------------+------------------+-------------+------------+--------------+---------------------+---------
+
 ...
+
 ...
+
 3 rows selected (1.483 seconds)
 
  
