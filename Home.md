@@ -25,9 +25,18 @@ all: 10.10.100.[11-14]
 
 * sudo clush -g all service mapr-warden restart
 
-* /opt/mapr/drill/drill-1.8.0/bin/drill-conf
 
 ## **Test your Drill setup**
+
+* Start the sqlline cli by running /opt/mapr/drill/drill-1.8.0/bin/drill-conf
+
+[mapr@qa-node11 ~]$ opt/apache-drill-1.9.0-SNAPSHOT/bin/drill-conf
+
+apache drill 1.9.0-SNAPSHOT 
+
+"a little sql for your nosql"
+
+0: jdbc:drill:> 
 
 ### Test if your drillbits are running :
 
@@ -59,4 +68,4 @@ To run this test first download a parquet file from [here](https://github.com/bi
 
 Then query it by running
 
-_SELECT * FROM dfs.tmp LIMIT 3;_
+* _SELECT * FROM dfs.tmp LIMIT 3;_
