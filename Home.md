@@ -29,6 +29,8 @@ all: 10.10.100.[11-14]
 
 ## **Test your Drill setup**
 
+Test if your drillbits are running :
+
 0: jdbc:drill:> _SELECT * FROM sys.drillbits;_
 
 ...
@@ -36,6 +38,8 @@ all: 10.10.100.[11-14]
 ...
 
 4 rows selected (2.206 seconds)
+
+Run a query that reads a JSON file that is part of the installation :
 
 0: jdbc:drill:> _SELECT * FROM cp.`employee.json` LIMIT 3;_
 
@@ -45,4 +49,6 @@ all: 10.10.100.[11-14]
 
 3 rows selected (1.483 seconds)
 
- 
+Run a query against a file on the MapR FS :
+
+Add a parquet file from [here](https://github.com/bitblender/parquet-samples) to the MapR FS
